@@ -1,16 +1,15 @@
-## Hi there 👋
+# JEXTOR231
 
-<!--
-**JEXTOR231/JEXTOR231** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Windows utilities · Interface design · Open source**
 
-Here are some ideas to get you started:
+I build desktop tools for switching between coding, client work and games.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently building [NEXORA](https://github.com/JEXTOR231/NEXORA)
+
+A Windows companion that lets you choose which apps belong to each activity. The first module understands Russian text commands and filters out apps that are already running.
+
+> Кайдзен, включи режим разработки.
+
+Next up is **Kaizen Dock**, a compact side panel for system metrics and profile controls.
+
+[Explore the project](https://github.com/JEXTOR231/NEXORA) · [Suggest a feature](https://github.com/JEXTOR231/NEXORA/issues/new)
